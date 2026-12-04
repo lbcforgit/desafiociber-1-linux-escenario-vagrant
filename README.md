@@ -126,3 +126,12 @@ El servidor de prácticas está en **198.18.42.2**. Su dominio de laboratorio es
     - Suspende el primer proceso con `kill -STOP`, verifica el cambio con `ps` y `jobs`, reanúdalo con `kill -CONT` y finalízalo con `kill -TERM`.
     - Comprueba qué PID sigue presente.
     - Para terminar las instancias de sleep de tu cuenta de prácticas, utiliza `killall -u "$USER" sleep`. Verifica el resultado con `pgrep -u "$USER" -x sleep`.
+
+## Licencias
+
+El código del laboratorio (Vagrantfile, provision.sh y scripts/) se distribuye
+bajo la [licencia MIT](LICENSE).
+
+El enunciado «El parte de la puerta de Santiago» y el contenido didáctico
+original de las evidencias se distribuyen bajo la licencia
+[Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
