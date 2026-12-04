@@ -1,4 +1,4 @@
-# Desafío CiberFP · El parte de la puerta de Santiago: Fundamentos de Linux, Ficheros, usuarios, redes y procesos
+# Desafío CiberFP · Fundamentos de Linux, Ficheros, usuarios, redes y procesos
 
 Durante el turno de tarde, el archivo del aula registró dos incidencias con identificadores parecidos. Tu misión es localizar el parte definitivo de **INC-204**, identificar el equipo que lo emitió y comprobar si la copia que distribuye el servidor coincide con la conservada en archivo.
 
